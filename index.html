@@ -68,7 +68,7 @@ function foot(){ft.textContent=vis()+' de '+TOT+' tópicos vistos'}
 function home(){bar('IBola de Cristal 03','Edital PGM Curitiba',()=>go('#'));
 let h='<div class="title"><big>IBola de Cristal 03</big></div><p class="sub">Assertivas do edital da Procuradoria de Curitiba: toque na matéria, escolha o tópico e leia.</p><button class="btn" id="sr">🎲 Tópico surpresa (qualquer matéria)</button><div class="h">Matérias, na ordem do peso na prova</div>';
 h+=D.map(m=>{const v=m.t.filter((_,i)=>seen(m,i)).length;
-return `<button class="cd" data-m="${m.id}"><span class="s">${m.t.length} tópicos · ${m.q} questões na prova</span><span class="t">${esc(m.n)}</span><span class="m">${v} de ${m.t.length} vistos</span><div class="bar"><i style="width:${v/m.t.length*100}%"></i></div></button><button class="rz" data-r="${m.id}">↺ Zerar esta matéria (${v} vistos)</button>`}).join('');
+return `<button class="cd" data-m="${m.id}"><span class="s">${m.t.length} tópicos · ${m.q} questões na prova · ${m.t.reduce((n,t)=>n+t.a.length,0)} assertivas</span><span class="t">${esc(m.n)}</span><span class="m">${v} de ${m.t.length} vistos</span><div class="bar"><i style="width:${v/m.t.length*100}%"></i></div></button><button class="rz" data-r="${m.id}">↺ Zerar esta matéria (${v} vistos)</button>`}).join('');
 h+=`<div class="foot"><button class="rz" id="rz" style="margin:0 auto">↺ Zerar todas as matérias</button></div>`;
 app.innerHTML=h;foot();
 app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>go('#m-'+b.dataset.m));
