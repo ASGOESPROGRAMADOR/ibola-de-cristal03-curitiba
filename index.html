@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IBola de Cristal 03 · PGM Curitiba</title><meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF2D6;--ink:#191916;--red:#FF0807;--salmon:#FE6E52;--yellow:#FBDD67;--brown:#B78445;--green:#DCEFC9;--green-b:#6F9F4C;--fs:17px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.5 'Noto Serif','Droid Serif',Georgia,serif;min-height:100vh;display:flex;flex-direction:column;-webkit-tap-highlight-color:transparent}
+.top{position:fixed;top:0;left:0;right:0;height:48px;background:#000;color:var(--yellow);display:flex;align-items:center;padding:0 14px;font:500 14px Roboto,system-ui,sans-serif;z-index:5}
+.top .l{flex:none;min-width:90px;font-size:15px;cursor:pointer;color:var(--yellow);background:none;border:0;padding:0;text-align:left;font-family:inherit;font-weight:500}
+.top .c{flex:1;text-align:center;padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .r{flex:none;min-width:90px;text-align:right}
+.top .r button{background:none;border:0;color:var(--yellow);font:500 19px Roboto,system-ui,sans-serif;cursor:pointer;padding:1px 6px}
+main.page{flex:1;width:100%;max-width:720px;margin:0 auto;padding:60px 16px 60px}
+.title{text-align:center;margin:18px 0 4px}.title big{display:block;color:var(--red);font-size:34px;font-weight:700;line-height:1.15}
+.sub{text-align:center;margin:4px 0 14px;font-style:italic}
+.h{text-align:center;color:var(--red);text-transform:uppercase;letter-spacing:.02em;margin:24px 0 6px}
+.cd{display:block;width:100%;text-align:left;font:inherit;color:inherit;border:1.6px solid var(--brown);background:rgba(255,255,255,.35);border-radius:12px;padding:16px 14px 14px;margin:14px 0;cursor:pointer}
+div.cd{cursor:default}
+.cd.sv{background:var(--green);border-color:var(--green-b)}
+.cd.nv{background:#FFE0B2;border:2.2px dashed #FB8C00}
+.cd.nv .s{color:#B45309;font-weight:700}
+.cd .s{display:block;margin:6px 0 0;color:var(--salmon);font:500 12px Roboto,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.cd .t{display:block;color:var(--red);font-weight:700;font-size:1.2em;line-height:1.5}
+.cd .m{display:block;margin-top:6px;font:400 13px Roboto,system-ui,sans-serif;color:var(--ink)}
+.bar{height:8px;border:1.6px solid var(--brown);border-radius:6px;background:rgba(255,255,255,.6);margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:#000}
+.btn{display:block;width:100%;font:500 15px Roboto,system-ui,sans-serif;background:#000;color:var(--yellow);border:0;border-radius:8px;padding:12px 14px;cursor:pointer;text-align:center}
+.btn[disabled]{background:#b8b09a;color:#f1e9cf;cursor:default}
+.btn.sec{background:#000}
+.nav{display:flex;gap:10px;margin:20px 0 8px}.nav .btn{flex:1;padding:12px 8px}
+.rz{display:block;margin:-6px 0 14px auto;font:500 13px Roboto,system-ui,sans-serif;background:none;border:1.6px solid #b5482f;color:#b5482f;border-radius:8px;padding:6px 12px;cursor:pointer}
+.rz.ask{background:#b5482f;color:#fff}
+.at{margin:6px 0 10px;text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+.fonte{font:400 12px Roboto,system-ui,sans-serif;color:#7a5a2a;white-space:nowrap}
+.eb{display:block;width:100%;background:#000;color:var(--yellow);border:0;border-radius:8px;padding:11px 12px;font:500 14px Roboto,system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase;cursor:pointer;text-align:left}
+.cn{display:none;margin-top:12px;padding:12px 12px 4px;border-radius:10px;background:rgba(255,255,255,.55);border:1.6px solid var(--brown)}
+.cd.sv .cn{border-color:var(--green-b)}
+.cd.nv .cn{border-color:#FB8C00}
+.cd.on .cn{display:block}
+.cn .lb{display:block;margin-bottom:8px;color:var(--salmon);font:700 12px Roboto,system-ui,sans-serif;letter-spacing:.08em}
+.cn p{margin:0 0 14px;font-size:.96em;line-height:1.6;text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:anywhere}
+.cn mark{background:none;color:inherit;font-weight:700;padding:0}
+.foot{margin-top:28px;text-align:center;font:400 13px Roboto,system-ui,sans-serif}
+footer{background:#191916;color:var(--yellow);text-align:center;padding:16px;font:400 13px Roboto,system-ui,sans-serif}
+@media(max-width:640px){main.page{padding:58px 8px 50px}.cd{padding:14px 11px 12px}.title big{font-size:30px}.cn{padding:11px 9px 3px}.cn p{font-size:.95em}}
+</style></head><body>
+<div class="top"><button class="l" id="tl">IBola de Cristal 03</button><div class="c" id="tc">Edital PGM Curitiba</div><div class="r"><button id="aa" aria-label="Tamanho do texto">Aa</button></div></div>
+<main class="page" id="app"></main>
+<footer id="ft"></footer>
+<script>
+const LS='ibola-03-v1',FS=[15,17,19,21,23];let S={},D=[],TOT=0;
+try{S=JSON.parse(localStorage.getItem(LS))||{}}catch(e){S={}}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
+let fi=1;try{const v=+localStorage.getItem(LS+'-fs');if(v>=0&&v<FS.length)fi=v}catch(e){}
+const setFs=()=>document.documentElement.style.setProperty('--fs',FS[fi]+'px');setFs();
+document.getElementById('aa').onclick=()=>{fi=(fi+1)%FS.length;setFs();try{localStorage.setItem(LS+'-fs',fi)}catch(e){}};
+const app=document.getElementById('app'),tl=document.getElementById('tl'),tc=document.getElementById('tc'),ft=document.getElementById('ft');
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const aula=t=>esc(t).split('¶').map(x=>'<p>'+x.replace(/\*\*(.+?)\*\*/g,'<mark>$1</mark>')+'</p>').join('');
+const seen=(m,i)=>!!S[m.id+'-'+i];
+const bar=(l,c,h)=>{tl.textContent=l;tl.onclick=h;tc.textContent=c};
+function go(h){try{history.pushState(null,'',h==='#'?location.pathname:h)}catch(e){}route(h)}
+function vis(){return D.reduce((s,m)=>s+m.t.filter((_,i)=>seen(m,i)).length,0)}
+function foot(){ft.textContent=vis()+' de '+TOT+' tópicos vistos'}
+function home(){bar('IBola de Cristal 03','Edital PGM Curitiba',()=>go('#'));
+let h='<div class="title"><big>IBola de Cristal 03</big></div><p class="sub">Assertivas do edital da Procuradoria de Curitiba: toque na matéria, escolha o tópico e leia.</p><button class="btn" id="sr">🎲 Tópico surpresa (qualquer matéria)</button><div class="h">Matérias, na ordem do peso na prova</div>';
+h+=D.map(m=>{const v=m.t.filter((_,i)=>seen(m,i)).length;
+return `<button class="cd" data-m="${m.id}"><span class="s">${m.t.length} tópicos · ${m.q} questões na prova</span><span class="t">${esc(m.n)}</span><span class="m">${v} de ${m.t.length} vistos</span><div class="bar"><i style="width:${v/m.t.length*100}%"></i></div></button><button class="rz" data-r="${m.id}">↺ Zerar esta matéria (${v} vistos)</button>`}).join('');
+h+=`<div class="foot"><button class="rz" id="rz" style="margin:0 auto">↺ Zerar todas as matérias</button></div>`;
+app.innerHTML=h;foot();
+app.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>go('#m-'+b.dataset.m));
+document.getElementById('sr').onclick=()=>{const m=D[Math.floor(Math.random()*D.length)];go('#t-'+m.id+'-'+Math.floor(Math.random()*m.t.length))};
+const ask=(b,txt,fn)=>b.onclick=()=>{if(!b.classList.contains('ask')){const o=b.textContent;b.classList.add('ask');b.textContent='Toque de novo para CONFIRMAR o zero';setTimeout(()=>{if(b.isConnected&&b.classList.contains('ask')){b.classList.remove('ask');b.textContent=o}},4000);return}fn()};
+ask(document.getElementById('rz'),'',()=>{S={};save();home()});
+app.querySelectorAll('[data-r]').forEach(b=>ask(b,'',()=>{Object.keys(S).forEach(k=>{if(k.startsWith(b.dataset.r+'-'))delete S[k]});save();home()}))}
+function mat(m){bar('← IBola de Cristal 03',m.n,()=>go('#'));
+let h=`<div class="h">${esc(m.n)} (${m.t.length} tópicos)</div><p class="sub">${m.q} questões na prova · itens do Anexo II do edital, com a numeração oficial</p><button class="btn" id="sr">🎲 Surpresa nesta matéria</button>`;
+h+=m.t.map((t,i)=>`<button class="cd" data-i="${i}"><span class="s">${seen(m,i)?'✓ visto · ':''}item ${esc(t.k)}${t.l?' · lei de Curitiba':''}</span><span class="t">${esc(t.n)}</span></button>`).join('');
+app.innerHTML=h;foot();
+document.getElementById('sr').onclick=()=>go('#t-'+m.id+'-'+Math.floor(Math.random()*m.t.length));
+app.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>go('#t-'+m.id+'-'+b.dataset.i))}
+function topico(m,i){const t=m.t[i];S[m.id+'-'+i]=1;save();bar('← Tópicos',m.n,()=>go('#m-'+m.id));
+let h=`<div class="h">${esc(m.n)}</div><p class="sub" style="font-weight:700;font-style:normal;color:var(--red)">${esc(t.k)}. ${esc(t.n)}</p>${t.l?'<p class="sub" style="margin-top:-8px;font-family:Roboto,sans-serif;font-size:12px;letter-spacing:.06em;color:var(--salmon)">LEI DE CURITIBA</p>':''}<p class="sub" style="font-size:.9em">As 3 primeiras (fundo creme) são as apostas principais. As seguintes (fundo verde) são extras tiradas de provas reais. Toque em "Explorar Conceito" para ver a mini aula, explicada do zero.</p>`;
+h+=t.a.map((a,k)=>`<div class="cd${a[4]==='N'?' nv':(k<3?'':' sv')}"><span class="s">${a[4]==='N'?'Novo no 03 · assunto que ficou de fora':(k<3?'Aposta principal '+(k+1):'Extra · prova real')}</span><p class="at">${esc(a[0])}${a[1]?' '+esc(a[1]):''}${a[3]?' <span class="fonte">'+esc(a[3])+'</span>':''}</p><button class="eb" aria-expanded="false">Explorar Conceito</button><div class="cn"><span class="lb">MINI AULA</span>${aula(a[2])}</div></div>`).join('');
+const mi=D.indexOf(m),pm=mi>0?D[mi-1]:null,nm=mi<D.length-1?D[mi+1]:null;
+const pvL=i?'‹ Anterior':(pm?'‹ '+esc(pm.n):'‹ Anterior'),nxL=i<m.t.length-1?'Próximo ›':(nm?esc(nm.n)+' ›':'Fim · início');
+h+=`<div class="nav"><button class="btn" id="pv"${i||pm?'':' disabled'}>${pvL}</button><button class="btn" id="tm">Temas</button><button class="btn" id="nx">${nxL}</button></div>`;
+if(i>=m.t.length-1&&nm)h+=`<p class="sub" style="font-size:.9em">Fim de ${esc(m.n)}. O botão da direita abre a próxima matéria.</p>`;
+app.innerHTML=h;foot();
+app.querySelectorAll('.cd').forEach(b=>{const x=b.querySelector('.eb');x.onclick=()=>{const on=b.classList.toggle('on');x.setAttribute('aria-expanded',on)}});
+document.getElementById('tm').onclick=()=>go('#m-'+m.id);
+document.getElementById('pv').onclick=()=>i?go('#t-'+m.id+'-'+(i-1)):(pm&&go('#t-'+pm.id+'-'+(pm.t.length-1)));
+document.getElementById('nx').onclick=()=>i<m.t.length-1?go('#t-'+m.id+'-'+(i+1)):(nm?go('#t-'+nm.id+'-0'):go('#'))}
+function route(x){const h=(typeof x==='string'?x:location.hash).replace('#','');let p;
+if(h.startsWith('m-')){const m=D.find(x=>x.id===h.slice(2));if(m)return mat(m),scrollTo(0,0)}
+if(h.startsWith('t-')){p=h.split('-');const m=D.find(x=>x.id===p[1]);const i=+p[2];if(m&&m.t[i])return topico(m,i),scrollTo(0,0)}
+home();scrollTo(0,0)}
+function parse(x){let m,t;x.split('\n').forEach(l=>{if(!l)return;if(l[0]=='@'){const p=l.slice(1).split('|');m={id:p[0],n:p[1],q:+p[2],t:[]};D.push(m)}else if(l[0]=='='){const p=l.slice(1).split('|'),lo=p[1][0]=='*';t={k:p[0],n:lo?p[1].slice(1):p[1],l:lo,a:[]};m.t.push(t)}else t.a.push(l.split('|'))});TOT=D.reduce((s,m)=>s+m.t.length,0)}
+fetch('dados3.txt?v=1').then(r=>r.text()).then(x=>{parse(x);addEventListener('popstate',()=>route());addEventListener('hashchange',()=>route());route()}).catch(()=>app.innerHTML='<div class="cd">Não foi possível carregar o edital.</div>');
+</script></body></html>
