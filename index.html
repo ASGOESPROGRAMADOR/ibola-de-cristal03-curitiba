@@ -99,5 +99,5 @@ if(h.startsWith('m-')){const m=D.find(x=>x.id===h.slice(2));if(m)return mat(m),s
 if(h.startsWith('t-')){p=h.split('-');const m=D.find(x=>x.id===p[1]);const i=+p[2];if(m&&m.t[i])return topico(m,i),scrollTo(0,0)}
 home();scrollTo(0,0)}
 function parse(x){let m,t;x.split('\n').forEach(l=>{if(!l)return;if(l[0]=='@'){const p=l.slice(1).split('|');m={id:p[0],n:p[1],q:+p[2],t:[]};D.push(m)}else if(l[0]=='='){const p=l.slice(1).split('|'),lo=p[1][0]=='*';t={k:p[0],n:lo?p[1].slice(1):p[1],l:lo,a:[]};m.t.push(t)}else t.a.push(l.split('|'))});TOT=D.reduce((s,m)=>s+m.t.length,0)}
-fetch('dados3.txt?v=3').then(r=>r.text()).then(x=>{parse(x);addEventListener('popstate',()=>route());addEventListener('hashchange',()=>route());route()}).catch(()=>app.innerHTML='<div class="cd">Não foi possível carregar o edital.</div>');
+fetch('dados3.txt?v=4').then(r=>r.text()).then(x=>{parse(x);addEventListener('popstate',()=>route());addEventListener('hashchange',()=>route());route()}).catch(()=>app.innerHTML='<div class="cd">Não foi possível carregar o edital.</div>');
 </script></body></html>
